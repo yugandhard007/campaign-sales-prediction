@@ -4,6 +4,10 @@ Estimate units sold from influencer-campaign attributes, find which levers matte
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-Ridge-f7931e) ![LightGBM](https://img.shields.io/badge/LightGBM-challenger-2a78d6) ![XGBoost](https://img.shields.io/badge/XGBoost-challenger-eb6834)
 
+![Case study walk-through](assets/walkthrough.gif)
+
+[Watch the 40-second walk-through (MP4)](assets/walkthrough.mp4): problem, key findings, charts and recommendations.
+
 ## TL;DR
 - **10,000 campaigns** (8,000 labelled, 2,000 to score) with currency and percent text, follower counts recorded in thousands, impossible values and missing fields.
 - **20% hold-out locked away before looking at a single sales number.** Every decision uses repeated 5×3 cross-validation on the other 6,400 rows.
