@@ -1,0 +1,7 @@
+data/*.csv
+notebooks/*.csv
+notebooks/*.joblib
+notebooks/campaign_pipeline.py
+notebooks/_*
+.ipynb_checkpoints/
+__pycache__/
